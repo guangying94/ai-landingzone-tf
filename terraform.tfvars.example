@@ -1,0 +1,10 @@
+# Terraform values file for customization
+# Copy this file to terraform.tfvars and modify the values as needed
+
+# resource_group_name = "rg-apim-production"
+# location = "West Europe"
+# apim_name = "apim-mycompany-prod"
+# publisher_name = "My Company"
+# publisher_email = "api-admin@mycompany.com"
+# environment = "production"
+# openai_backend_url = "https://your-openai-resource.openai.azure.com/openai"
